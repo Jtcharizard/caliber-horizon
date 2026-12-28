@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "id": "dunes-02",
+  "name": "Dunas de Cobre",
+  "biome": "deserto",
+  "widthCells": 1200,
+  "heightCells": 675,
+  "seed": 7311,
+  "baseRowCells": 495,
+  "hillAmp1Cells": 44,
+  "hillAmp2Cells": 18,
+  "plateauRowCells": 486,
+  "plateauHalfWidthCells": 28,
+  "plateauSlopeCells": 34,
+  "spawnsXCells": [105, 255, 400, 555, 645, 800, 945, 1095],
+  "topsoilCells": 8,
+  "topsoilMaterial": "sand",
+  "sandDepthCells": 120,
+  "subMaterial": "sand",
+  "rockBottomCells": 18,
+  "windPercent": 90,
+  "platforms": []
+}

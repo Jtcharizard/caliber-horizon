@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "items": [
+    { "id": "padrao", "name": "Pintura de Fábrica", "cost": 0, "description": "As cores originais de cada veículo." },
+    { "id": "camuflagem", "name": "Camuflagem de Selva", "cost": 400, "description": "Verde militar com faixas claras." },
+    { "id": "aurora", "name": "Aurora Boreal", "cost": 350, "description": "Verde-água e violeta cintilantes." },
+    { "id": "gelo", "name": "Gelo Polar", "cost": 500, "description": "Azul-claro e branco de geleira." },
+    { "id": "ouro", "name": "Ouro Velho", "cost": 600, "description": "Dourado polido com sombra de bronze." },
+    { "id": "brasas", "name": "Brasas Vivas", "cost": 700, "description": "Vermelho fundo com laranja de fogo." },
+    { "id": "neon", "name": "Neon Noturno", "cost": 900, "description": "Ciano e magenta elétricos." }
+  ]
+}

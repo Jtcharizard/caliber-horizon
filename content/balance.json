@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "simulation": { "ticksPerSecond": 60 },
+  "world": {
+    "cellSize": 2,
+    "gravityPerTick": 90,
+    "windMaxPerTick": 6,
+    "maxPowerVelocityPerTick": 16,
+    "maxShotTicks": 1200
+  },
+  "turn": { "seconds": 60, "paPerTurn": 2, "moveCostPa": 1, "fireCostPa": 1 },
+  "movement": {
+    "moveUnits": 44,
+    "moveStepUnits": 4,
+    "fallSafeUnits": 50,
+    "fallDamagePerUnit": 1
+  },
+  "economy": {
+    "winCredits": 120,
+    "loseCredits": 45,
+    "drawCredits": 70,
+    "creditPerDamage": 1,
+    "winXp": 100,
+    "loseXp": 40,
+    "xpPerLevel": 250
+  }
+}

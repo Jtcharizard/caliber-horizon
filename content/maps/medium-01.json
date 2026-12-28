@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "id": "medium-01",
+  "name": "Vale do Horizonte",
+  "biome": "vale",
+  "widthCells": 1200,
+  "heightCells": 675,
+  "seed": 20261228,
+  "baseRowCells": 480,
+  "hillAmp1Cells": 26,
+  "hillAmp2Cells": 12,
+  "plateauRowCells": 470,
+  "plateauHalfWidthCells": 26,
+  "plateauSlopeCells": 28,
+  "spawnsXCells": [110, 260, 410, 560, 640, 790, 940, 1090],
+  "topsoilCells": 10,
+  "topsoilMaterial": "dirt",
+  "sandDepthCells": 64,
+  "subMaterial": "sand",
+  "rockBottomCells": 26,
+  "windPercent": 100,
+  "platforms": []
+}

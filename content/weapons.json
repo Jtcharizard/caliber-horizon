@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "weapons": [
+    { "id": "faisca", "name": "Faísca", "damage": 32, "blastRadius": 68, "ammo": -1, "description": "Obus leve de uso livre. Cratera média." },
+    { "id": "dardo", "name": "Dardo", "damage": 46, "blastRadius": 58, "ammo": 2, "description": "Tiro certeiro e concentrado. Duas cargas." },
+
+    { "id": "estilhaco", "name": "Estilhaço", "damage": 42, "blastRadius": 86, "ammo": -1, "description": "Obus pesado de fragmentação. Cratera grande." },
+    { "id": "terremoto", "name": "Terremoto", "damage": 58, "blastRadius": 104, "ammo": 1, "description": "Carga sísmica de uso único. Dano e cratera enormes." },
+
+    { "id": "bolide", "name": "Bólide", "damage": 36, "blastRadius": 76, "ammo": -1, "description": "Bala de canhão padrão, boa em qualquer distância." },
+    { "id": "saraivada", "name": "Saraivada", "damage": 48, "blastRadius": 92, "ammo": 2, "description": "Salva de fragmentos. Explosão larga, duas cargas." },
+
+    { "id": "ferrao", "name": "Ferrão", "damage": 28, "blastRadius": 60, "ammo": -1, "description": "Foguete pequeno e rápido de uso livre." },
+    { "id": "enxame", "name": "Enxame", "damage": 36, "blastRadius": 78, "ammo": 3, "description": "Três micro-foguetes de explosão média." },
+
+    { "id": "ariete", "name": "Aríete", "damage": 46, "blastRadius": 90, "ammo": -1, "description": "Projétil blindado do canhão principal." },
+    { "id": "cataclismo", "name": "Cataclismo", "damage": 62, "blastRadius": 112, "ammo": 1, "description": "Uma única ogiva capaz de apagar um morro." },
+
+    { "id": "centelha", "name": "Centelha", "damage": 38, "blastRadius": 78, "ammo": -1, "description": "Carga elétrica precisa e estável." },
+    { "id": "relampago", "name": "Relâmpago", "damage": 50, "blastRadius": 86, "ammo": 2, "description": "Descarga de alto dano. Duas cargas." },
+
+    { "id": "britadeira", "name": "Britadeira", "damage": 40, "blastRadius": 94, "ammo": -1, "description": "Impacto que escava fundo no terreno." },
+    { "id": "sismo", "name": "Sismo", "damage": 52, "blastRadius": 110, "ammo": 1, "description": "Onda de choque de uso único. Cratera gigante." },
+
+    { "id": "flecha", "name": "Flecha", "damage": 34, "blastRadius": 70, "ammo": -1, "description": "Munição leve de longo alcance." },
+    { "id": "bombarda", "name": "Bombarda", "damage": 47, "blastRadius": 84, "ammo": 2, "description": "Bomba planadora de alto dano. Duas cargas." },
+
+    { "id": "garra", "name": "Garra", "damage": 30, "blastRadius": 64, "ammo": -1, "description": "Granada ágil de uso livre." },
+    { "id": "presas", "name": "Presas", "damage": 42, "blastRadius": 76, "ammo": 3, "description": "Três granadas de fragmentação." },
+
+    { "id": "colosso", "name": "Colosso", "damage": 48, "blastRadius": 96, "ammo": -1, "description": "Canhão-morteiro do Titã." },
+    { "id": "abalo", "name": "Abalo", "damage": 60, "blastRadius": 116, "ammo": 1, "description": "Tiro único de força brutal e cratera máxima." },
+
+    { "id": "jato", "name": "Jato", "damage": 35, "blastRadius": 74, "ammo": -1, "description": "Foguete de jato com bom empuxo." },
+    { "id": "maremoto", "name": "Maremoto", "damage": 49, "blastRadius": 94, "ammo": 2, "description": "Carga de água e fragmentos, explosão larga." },
+
+    { "id": "brasa", "name": "Brasa", "damage": 37, "blastRadius": 76, "ammo": -1, "description": "Granada incendiária de uso livre." },
+    { "id": "solar", "name": "Solar", "damage": 51, "blastRadius": 90, "ammo": 2, "description": "Ogiva de fogo intenso. Duas cargas." }
+  ]
+}

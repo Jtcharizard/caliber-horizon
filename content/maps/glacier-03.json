@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "id": "glacier-03",
+  "name": "Geleira Uivante",
+  "biome": "geleira",
+  "widthCells": 1200,
+  "heightCells": 675,
+  "seed": 44251,
+  "baseRowCells": 470,
+  "hillAmp1Cells": 34,
+  "hillAmp2Cells": 20,
+  "plateauRowCells": 462,
+  "plateauHalfWidthCells": 30,
+  "plateauSlopeCells": 36,
+  "spawnsXCells": [100, 250, 402, 552, 648, 798, 950, 1100],
+  "topsoilCells": 16,
+  "topsoilMaterial": "ice",
+  "sandDepthCells": 70,
+  "subMaterial": "dirt",
+  "rockBottomCells": 30,
+  "windPercent": 135,
+  "platforms": []
+}

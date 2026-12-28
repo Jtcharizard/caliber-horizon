@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "id": "canyon-05",
+  "name": "Cânion Rubro",
+  "biome": "canion",
+  "widthCells": 1200,
+  "heightCells": 675,
+  "seed": 12907,
+  "baseRowCells": 470,
+  "hillAmp1Cells": 60,
+  "hillAmp2Cells": 26,
+  "plateauRowCells": 452,
+  "plateauHalfWidthCells": 24,
+  "plateauSlopeCells": 30,
+  "spawnsXCells": [108, 258, 408, 558, 642, 792, 942, 1092],
+  "topsoilCells": 12,
+  "topsoilMaterial": "dirt",
+  "sandDepthCells": 84,
+  "subMaterial": "sand",
+  "rockBottomCells": 28,
+  "windPercent": 115,
+  "platforms": []
+}

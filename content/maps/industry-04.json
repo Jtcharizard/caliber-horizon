@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "id": "industry-04",
+  "name": "Complexo Ferro",
+  "biome": "industria",
+  "widthCells": 1200,
+  "heightCells": 675,
+  "seed": 8842,
+  "baseRowCells": 490,
+  "hillAmp1Cells": 18,
+  "hillAmp2Cells": 8,
+  "plateauRowCells": 482,
+  "plateauHalfWidthCells": 26,
+  "plateauSlopeCells": 26,
+  "spawnsXCells": [110, 262, 414, 566, 634, 786, 938, 1090],
+  "topsoilCells": 6,
+  "topsoilMaterial": "concrete",
+  "sandDepthCells": 40,
+  "subMaterial": "dirt",
+  "rockBottomCells": 22,
+  "windPercent": 80,
+  "platforms": [
+    { "x0Cell": 300, "x1Cell": 390, "rowCell": 425, "heightCells": 7, "material": "metal" },
+    { "x0Cell": 820, "x1Cell": 900, "rowCell": 425, "heightCells": 7, "material": "metal" },
+    { "x0Cell": 440, "x1Cell": 540, "rowCell": 378, "heightCells": 8, "material": "concrete" },
+    { "x0Cell": 660, "x1Cell": 760, "rowCell": 378, "heightCells": 8, "material": "concrete" }
+  ]
+}
