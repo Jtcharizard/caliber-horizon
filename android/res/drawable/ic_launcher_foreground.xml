@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emblema original: mira circular, sol nascente e horizonte. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Anel da mira -->
+    <path
+        android:fillColor="#37C8D8"
+        android:fillType="evenOdd"
+        android:pathData="M54,31 a23,23 0 1,0 0.02,0 Z M54,37 a17,17 0 1,1 -0.02,0 Z" />
+
+    <!-- Sol -->
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M54,44 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+
+    <!-- Disparo subindo em diagonal -->
+    <path
+        android:fillColor="#F08A4B"
+        android:pathData="M52,58 L58,52 L63,53 L65,47 L70,49 L68,55 L64,59 L58,64 Z" />
+
+    <!-- Horizonte -->
+    <path
+        android:fillColor="#F2B441"
+        android:pathData="M23,74 L85,74 L80,83 L28,83 Z" />
+</vector>

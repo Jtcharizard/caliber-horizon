@@ -1,0 +1,20 @@
+{
+  "name": "caliber-horizon",
+  "version": "0.2.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "description": "Caliber Horizon - jogo de artilharia por turnos",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/core/*.test.ts",
+    "build:web": "node tools/build-web.mjs",
+    "serve": "node tools/serve.mjs 3000",
+    "build:apk": "bash tools/build-apk.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.0"
+  }
+}

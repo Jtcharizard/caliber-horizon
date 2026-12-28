@@ -1,18 +1,15 @@
-# Dependências
 node_modules/
-
-# Build e caches
 build/
 dist/
+preview/
 .cache/
 *.log
-
-# Sistemas
 .DS_Store
 Thumbs.db
-
-# Segredos
-.env
-.env.*
+.env*
 !.env.example
 *.pem
+*.keystore
+.avd/
+
+site/assets/*.apk
