@@ -1,0 +1,18 @@
+# Dependências
+node_modules/
+
+# Build e caches
+build/
+dist/
+.cache/
+*.log
+
+# Sistemas
+.DS_Store
+Thumbs.db
+
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
