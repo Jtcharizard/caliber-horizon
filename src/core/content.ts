@@ -230,8 +230,8 @@ function parseVehicles(raw: unknown, weapons: ReadonlyMap<string, WeaponDef>): M
     const w1 = weaponList[1];
     if (typeof w0 !== 'string' || typeof w1 !== 'string') fail(`${ctx}.weapons deve conter textos`);
     if (w0 === w1) fail(`${ctx}.weapons não pode repetir a arma`);
-    if (!weapons.has(w0)) fail(`${ctx}: arma desconhecida \"${w0}\"`);
-    if (!weapons.has(w1)) fail(`${ctx}: arma desconhecida \"${w1}\"`);
+    if (!weapons.has(w0)) fail(`${ctx}: arma desconhecida "${w0}"`);
+    if (!weapons.has(w1)) fail(`${ctx}: arma desconhecida "${w1}"`);
     const def: VehicleDef = {
       id: strField(o, 'id', ctx),
       name: strField(o, 'name', ctx),
