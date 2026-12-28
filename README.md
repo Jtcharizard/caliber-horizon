@@ -4,7 +4,9 @@ Jogo original de artilharia por turnos, com partidas de até 8 participantes, te
 
 ## Estado
 
-Planejamento técnico e primeira entrega em andamento. Ainda não há código de jogo.
+Planejamento técnico concluído na primeira entrega. Ainda não há código de jogo.
+
+- Primeira entrega técnica: [docs/PRIMEIRA_ENTREGA.md](docs/PRIMEIRA_ENTREGA.md)
 
 ## Escopo do lançamento
 
@@ -13,10 +15,6 @@ Planejamento técnico e primeira entrega em andamento. Ainda não há código de
 - Física autoritativa no servidor.
 - Progressão apenas cosmética.
 - Contas de visitante e contas registradas com sincronização nas plataformas.
-
-## Documento de referência
-
-A especificação mestra do projeto será publicada em `docs/`.
 
 ## Plataformas
 
