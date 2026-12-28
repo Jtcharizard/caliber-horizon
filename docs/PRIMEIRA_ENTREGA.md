@@ -3,6 +3,8 @@
 Estado: planejamento. Nenhum código de jogo existe ainda.
 Data: 28/12/2026.
 
+> **Revisão (28/12/2026):** para entregar o protótipo com APK Android instalável, a engine foi revista de Godot 4.8 .NET para TypeScript + canvas com casca Android (WebView). O núcleo de simulação continua puro e sem engine; o servidor previsto passa a rodar o mesmo núcleo em Node.js. Veja [docs/adr/0001-pilha-web-e-apk-android.md](adr/0001-pilha-web-e-apk-android.md). O restante deste documento descreve o plano original e continua válido como referência de produto, salvo a troca de engine/servidor indicada na ADR.
+
 Este documento cobre: engine, arquitetura, diretórios, tecnologias, multiplayer, terreno destrutível, plano, riscos, dependências externas e critérios do primeiro protótipo.
 
 ## 1. Engine escolhida e justificativa
