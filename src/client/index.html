@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#070b18">
+<title>Caliber Horizon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="stage"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="roster left" id="rosterLeft"></div>
+      <div class="hub">
+        <div class="hub-row">
+          <span id="timerText">60</span>
+          <span class="wind">
+            <span id="windArrow" aria-hidden="true">
+              <svg width="20" height="12" viewBox="0 0 20 12" fill="none">
+                <path d="M1 6 H16 M11 1.5 L17 6 L11 10.5" stroke="#ffd166" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span id="windText">Vento calmo</span>
+          </span>
+          <button id="btnQuit" type="button" title="Sair para o menu">SAIR</button>
+        </div>
+        <div id="turnText">Turno 1</div>
+        <div id="initiative"></div>
+      </div>
+      <div class="roster right" id="rosterRight"></div>
+    </div>
+
+    <div id="toast"></div>
+
+    <div class="hud-bottom">
+      <div class="weapons" id="weaponBar"></div>
+      <div class="controls">
+        <div class="gauge">
+          <div class="label"><span>Ângulo</span><b id="angleVal">45.0°</b></div>
+          <div class="row">
+            <button class="step" id="angleMinus" type="button" aria-label="Diminuir ângulo">−</button>
+            <input id="angleRange" type="range" min="0" max="180" step="0.5" value="45">
+            <button class="step" id="anglePlus" type="button" aria-label="Aumentar ângulo">+</button>
+          </div>
+        </div>
+        <div class="gauge">
+          <div class="label"><span>Potência</span><b id="powerVal">60.0%</b></div>
+          <div class="row">
+            <button class="step" id="powerMinus" type="button" aria-label="Diminuir potência">−</button>
+            <input id="powerRange" type="range" min="0" max="100" step="0.5" value="60">
+            <button class="step" id="powerPlus" type="button" aria-label="Aumentar potência">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="drive">
+        <div class="move-row">
+          <button class="step" id="moveLeft" type="button" aria-label="Mover para a esquerda">◀</button>
+          <button class="step" id="moveRight" type="button" aria-label="Mover para a direita">▶</button>
+          <button class="pass" id="btnPass" type="button">PASSAR</button>
+        </div>
+        <div class="drive-info"><span id="fuelText">Comb. 100</span><span id="paText">PA 2</span></div>
+      </div>
+      <button id="btnFire" type="button">DISPARAR</button>
+    </div>
+  </div>
+
+  <div id="menu">
+    <div class="menu-head">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">◈</div>
+        <div>
+          <div class="title">CALIBER HORIZON</div>
+          <div class="subtitle">Artilharia por turnos</div>
+        </div>
+      </div>
+      <div class="profile-chip">
+        <div class="pinfo">
+          <b id="pLevel">Nível 1</b>
+          <span id="pStats">0 vitórias · 0 batalhas</span>
+          <div class="xpbar"><i id="pXp"></i></div>
+        </div>
+        <div class="credits">◆ <b id="pCredits">0</b></div>
+        <button class="btn small" id="btnGarage" type="button">GARAGEM</button>
+        <button class="btn small" id="btnSound" type="button">SOM: ON</button>
+      </div>
+    </div>
+    <div class="menu-body">
+      <section class="panel side">
+        <h2>Modo de jogo</h2>
+        <div class="opts" id="modeOpts"></div>
+        <h2>Dificuldade dos bots</h2>
+        <div class="opts" id="diffOpts"></div>
+        <h2>Mapa</h2>
+        <div class="opts" id="mapOpts"></div>
+        <div class="hero-wrap"><canvas id="heroArt" width="480" height="240"></canvas></div>
+      </section>
+      <section class="panel grow">
+        <h2>Seu veículo</h2>
+        <div class="cards" id="cards"></div>
+      </section>
+    </div>
+    <div class="menu-foot">
+      <button id="btnPlay" class="btn primary big" type="button">JOGAR</button>
+      <span class="note" id="menuNote"></span>
+    </div>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <div class="ov-card">
+      <div id="overlayTitle">VITÓRIA</div>
+      <div id="overlaySub"></div>
+      <div id="overlayRewards"></div>
+      <div class="ovBtns">
+        <button id="btnRematch" class="btn primary" type="button">REVANCHE</button>
+        <button id="btnMenu" class="btn" type="button">MENU</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="garage" class="hidden">
+    <div class="garage-card">
+      <div class="garage-head">
+        <h2>Garagem</h2>
+        <span class="credits">◆ <b id="garageCredits">0</b></span>
+        <button id="btnGarageClose" class="btn small" type="button">VOLTAR</button>
+      </div>
+      <p class="garage-note">Pinturas cosméticas: mudam só a aparência. Créditos vêm das partidas.</p>
+      <div class="garage-preview">
+        <canvas id="garagePreview" width="480" height="220"></canvas>
+        <div class="garage-info">
+          <b id="garageName">—</b>
+          <span id="garageDesc"></span>
+          <span id="garageMsg" class="garage-msg"></span>
+        </div>
+      </div>
+      <div class="garage-list" id="garageList"></div>
+    </div>
+  </div>
+
+  <div id="rotate">Gire o aparelho para a horizontal.</div>
+
+  <div id="fatal" style="display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:99;background:#070b18;color:#ffd166;align-items:center;justify-content:center;padding:24px;text-align:center;font:600 16px/1.4 system-ui,sans-serif">
+    <span id="fatalText"></span>
+  </div>
+</div>
+<script>
+  window.addEventListener('error', function (e) {
+    var box = document.getElementById('fatal');
+    if (!box) return;
+    box.style.display = 'flex';
+    var where = e.filename ? ' (' + e.filename.split('/').pop() + ':' + e.lineno + ')' : '';
+    document.getElementById('fatalText').textContent = 'Falha ao iniciar: ' + (e.message || 'erro desconhecido') + where;
+  });
+</script>
+<script src="game.js"></script>
+</body>
+</html>
